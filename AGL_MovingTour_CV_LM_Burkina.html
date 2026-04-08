@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGL Moving Tour – Guide CV & Lettre de Motivation</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Nunito Sans', sans-serif; }
+  body { background: #f0f0f0; padding: 32px 16px; }
+
+  .poster { background: #fff; max-width: 860px; margin: 0 auto 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.10); }
+
+  .header { background: #1d355e; padding: 18px 28px 14px; display: flex; align-items: center; justify-content: space-between; }
+  .logo-agl { background: #eed58e; color: #1d355e; font-weight: 700; font-size: 20px; padding: 6px 12px; border-radius: 4px; letter-spacing: 1px; }
+  .header-title { color: #fff; font-size: 13px; font-weight: 400; opacity: 0.8; margin-left: 14px; }
+  .header-badge { background: #eed58e; color: #1d355e; font-weight: 700; font-size: 11px; padding: 4px 10px; border-radius: 20px; }
+  .title-bar { background: #1d355e; padding: 0 28px 22px; }
+  .main-title { color: #eed58e; font-size: 28px; font-weight: 700; letter-spacing: 0.5px; }
+  .sub-title { color: #fff; font-size: 15px; font-weight: 400; opacity: 0.85; margin-top: 4px; }
+
+  .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .col { padding: 22px 24px; }
+  .col-do { background: #F0F7F4; border-right: 1px solid #e0e0e0; }
+  .col-dont { background: #FEF3F2; }
+  .col-header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 2px solid; }
+  .col-do .col-header { border-color: #00853F; }
+  .col-dont .col-header { border-color: #EF2B2D; }
+  .icon-circle { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 18px; flex-shrink: 0; }
+  .icon-do { background: #00853F; color: #fff; }
+  .icon-dont { background: #EF2B2D; color: #fff; }
+  .col-label { font-size: 16px; font-weight: 700; line-height: 1.2; }
+  .col-do .col-label { color: #00853F; }
+  .col-dont .col-label { color: #EF2B2D; }
+  .col-sublabel { font-size: 11px; color: #666; margin-top: 2px; }
+
+  .item { margin-bottom: 12px; }
+  .item-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.5px; padding: 2px 7px; border-radius: 20px; margin-bottom: 4px; text-transform: uppercase; }
+  .tag-do { background: #D0EDD9; color: #006830; }
+  .tag-dont { background: #FDDADA; color: #C0201E; }
+  .item-title { font-size: 13px; font-weight: 700; color: #1a1a1a; margin-bottom: 2px; }
+  .item-desc { font-size: 12px; color: #444; line-height: 1.5; }
+  .item-example { font-size: 11px; background: #fff; border-left: 3px solid; padding: 5px 8px; margin-top: 5px; border-radius: 0 4px 4px 0; color: #333; font-style: italic; line-height: 1.5; }
+  .col-do .item-example { border-color: #00853F; }
+  .col-dont .item-example { border-color: #EF2B2D; }
+  .item-example strong { font-style: normal; font-weight: 700; }
+
+  .section-label { font-size: 10px; font-weight: 700; color: #1d355e; text-transform: uppercase; letter-spacing: 0.8px; background: #eef2f8; padding: 4px 10px; border-radius: 20px; display: inline-block; margin: 14px 0 10px; }
+
+  .structure-box { background: #fff; border: 1px solid #d0d8ec; border-radius: 6px; padding: 14px 20px; margin: 16px 24px; }
+  .structure-title { font-size: 11px; font-weight: 700; color: #1d355e; text-transform: uppercase; letter-spacing: 0.7px; margin-bottom: 10px; }
+  .structure-steps { display: flex; align-items: center; }
+  .step-box { flex: 1; text-align: center; padding: 8px 6px; }
+  .step-num { width: 22px; height: 22px; background: #1d355e; color: #eed58e; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; margin: 0 auto 5px; }
+  .step-label { font-size: 10px; font-weight: 700; color: #1d355e; }
+  .step-desc { font-size: 9px; color: #555; margin-top: 2px; line-height: 1.4; }
+  .arrow { color: #eed58e; font-size: 18px; font-weight: 700; flex-shrink: 0; background: #1d355e; padding: 0 3px; border-radius: 2px; }
+
+  .stripe-footer { height: 5px; background: linear-gradient(to right, #EF2B2D 50%, #00853F 50%); }
+  .footer { background: #1d355e; padding: 10px 28px; display: flex; align-items: center; justify-content: space-between; }
+  .footer-text { color: rgba(255,255,255,0.7); font-size: 11px; }
+  .footer-tag { color: #eed58e; font-size: 11px; font-weight: 700; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .poster { box-shadow: none; margin: 0 auto; page-break-after: always; }
+    .poster:last-child { page-break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== AFFICHE 1 : CV ===================== -->
+<div class="poster">
+  <div class="header">
+    <div style="display:flex;align-items:center">
+      <span class="logo-agl">AGL</span>
+      <span class="header-title">Moving Tour · Burkina Faso</span>
+    </div>
+    <span class="header-badge">Coaching Insertion Pro</span>
+  </div>
+  <div class="title-bar">
+    <div class="main-title">CV TRANSPORT &amp; LOGISTIQUE</div>
+    <div class="sub-title">Ce qu'il faut faire / Absolument à éviter</div>
+  </div>
+
+  <div class="columns">
+    <div class="col col-do">
+      <div class="col-header">
+        <div class="icon-circle icon-do">✓</div>
+        <div>
+          <div class="col-label">Ce qu'il faut faire</div>
+          <div class="col-sublabel">Les bons réflexes</div>
+        </div>
+      </div>
+
+      <div class="section-label">Forme et structure</div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Format</div>
+        <div class="item-title">Tenir sur 1 page, enregistrer en PDF et bien nommer le fichier</div>
+        <div class="item-example"><strong>Exemple :</strong> CV_Kofi_OUEDRAOGO_Transit.pdf</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Email</div>
+        <div class="item-title">Utiliser une adresse email professionnelle</div>
+        <div class="item-desc">L'adresse email est la première impression donnée au recruteur</div>
+        <div class="item-example"><strong>Correct :</strong> kofi.ouedraogo@gmail.com</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Photo</div>
+        <div class="item-title">Choisir une photo sobre et professionnelle</div>
+        <div class="item-desc">Fond neutre, tenue correcte, format passeport</div>
+      </div>
+
+      <div class="section-label">Contenu et expériences</div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Actions</div>
+        <div class="item-title">Décrire ses missions avec des mots d'action précis</div>
+        <div class="item-desc">Montrer ce qui a été concrètement réalisé</div>
+        <div class="item-example"><strong>Exemple :</strong> "Traiter 30 dossiers de transit import par mois sous SYDONIA"</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Compétences</div>
+        <div class="item-title">Mentionner les compétences propres à la logistique</div>
+        <div class="item-desc">Incoterms, SYDONIA, corridors CEDEAO, gestion de stock, Excel</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Langues</div>
+        <div class="item-title">Indiquer le niveau réel pour chaque langue</div>
+        <div class="item-desc">Notions / Intermédiaire / Courant. L'anglais est un vrai atout en logistique</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-do">Permis</div>
+        <div class="item-title">Mentionner le permis de conduire si obtenu</div>
+        <div class="item-desc">Très valorisé pour les postes terrain et la gestion de flotte</div>
+      </div>
+    </div>
+
+    <div class="col col-dont">
+      <div class="col-header">
+        <div class="icon-circle icon-dont">✕</div>
+        <div>
+          <div class="col-label">Absolument à éviter</div>
+          <div class="col-sublabel">Les erreurs éliminatoires</div>
+        </div>
+      </div>
+
+      <div class="section-label">Forme et structure</div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Longueur</div>
+        <div class="item-title">Rédiger un CV de 3 pages sans expérience</div>
+        <div class="item-desc">Plus long n'est pas plus qualitatif. Un recruteur passe 30 secondes sur un CV</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Email</div>
+        <div class="item-title">Utiliser une adresse email non professionnelle</div>
+        <div class="item-example"><strong>À éviter :</strong> diablo92@yahoo.fr / beaugosse_bf@hotmail.com</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Photo</div>
+        <div class="item-title">Choisir une photo floue, de soirée ou ne pas en mettre</div>
+        <div class="item-desc">Une mauvaise photo peut disqualifier avant lecture</div>
+      </div>
+
+      <div class="section-label">Contenu et formulations</div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Formules vides</div>
+        <div class="item-title">Écrire "Sérieux, dynamique, motivé"</div>
+        <div class="item-desc">Tout le monde l'écrit. Illustrer avec des faits concrets à la place</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Imprécision</div>
+        <div class="item-title">Écrire "J'ai participé à de nombreuses tâches"</div>
+        <div class="item-desc">Préciser ce qui a été fait, les volumes et les outils utilisés</div>
+        <div class="item-example"><strong>Reformuler :</strong> "Suivre 15 expéditions par semaine sur le corridor Abidjan-Ouaga"</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Mensonge</div>
+        <div class="item-title">Mentir sur ses compétences</div>
+        <div class="item-desc">Un recruteur peut tester en entretien. Maîtriser Excel signifie savoir utiliser les formules de base</div>
+      </div>
+
+      <div class="item">
+        <div class="item-tag tag-dont">Fichier</div>
+        <div class="item-title">Envoyer un fichier .docx ou mal nommé</div>
+        <div class="item-desc">Toujours envoyer en PDF. Jamais "CV final version3 copie.docx"</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stripe-footer"></div>
+  <div class="footer">
+    <span class="footer-text">Au coeur des transformations du Burkina Faso</span>
+    <span class="footer-tag">#AGLMovingTour</span>
+  </div>
+</div>
+
+
+<!-- ===================== AFFICHE 2 : LETTRE DE MOTIVATION ===================== -->
+<div class="poster">
+  <div class="header">
+    <div style="display:flex;align-items:center">
+      <span class="logo-agl">AGL</span>
+      <span class="header-title">Moving Tour · Burkina Faso</span>
+    </div>
+    <span class="header-badge">Coaching Insertion Pro</span>
+  </div>
+  <div class="title-bar">
+    <div class="main-title">LETTRE DE MOTIVATION</div>
+    <div class="sub-title">Ce qu'il faut faire / Absolument à éviter</div>
+  </div>
+
+  <div class="structure-box">
+    <div class="structure-title">Structure en 4 blocs — 1 page maximum</div>
+    <div class="structure-steps">
+      <div class="step-box">
+        <div class="step-num">1</div>
+        <div class="step-label">Accroche</div>
+        <div class="step-desc">Pourquoi cette entreprise aujourd'hui</div>
+      </div>
+      <div class="arrow">›</div>
+      <div class="step-box">
+        <div class="step-num">2</div>
+        <div class="step-label">Valeur</div>
+        <div class="step-desc">Ce que l'on apporte, avec des faits</div>
+      </div>
+      <div class="arrow">›</div>
+      <div class="step-box">
+        <div class="step-num">3</div>
+        <div class="step-label">Intérêt</div>
+        <div class="step-desc">Ce que l'on sait de l'entreprise</div>
+      </div>
+      <div class="arrow">›</div>
+      <div class="step-box">
+        <div class="step-num">4</div>
+        <div class="step-label">Conclusion</div>
+        <div class="step-desc">Disponibilité et demande d'entretien</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="columns">
+    <div class="col col-do">
+      <div class="col-header">
+        <div class="icon-circle icon-do">✓</div>
+        <div>
+          <div class="col-label">Ce qu'il faut faire</div>
+          <div class="col-sublabel">Les bons réflexes</div>
+        </div>
+      </div>
+
+      <div class="section-label">L'accroche</div>
+      <div class="item">
+        <div class="item-tag tag-do">Contexte</div>
+        <div class="item-title">Partir d'un fait concret sur l'entreprise</div>
+        <div class="item-desc">Montrer que des recherches ont été faites avant d'écrire</div>
+        <div class="item-example"><strong>Exemple :</strong> "Premier opérateur multimodal présent dans 51 pays à l'international, AGL est la structure où je souhaite démarrer ma carrière"</div>
+      </div>
+
+      <div class="section-label">La valeur apportée</div>
+      <div class="item">
+        <div class="item-tag tag-do">Précision</div>
+        <div class="item-title">Décrire ses actions avec des mots précis et des chiffres</div>
+        <div class="item-desc">Rendre son expérience concrète et vérifiable</div>
+        <div class="item-example"><strong>Exemple :</strong> "Suivre 15 expéditions par semaine et traiter les dossiers douaniers sous SYDONIA"</div>
+      </div>
+      <div class="item">
+        <div class="item-tag tag-do">Lien</div>
+        <div class="item-title">Relier ses compétences aux besoins du poste</div>
+        <div class="item-desc">Chaque paragraphe doit répondre à la question : en quoi suis-je utile ici</div>
+      </div>
+
+      <div class="section-label">L'entreprise</div>
+      <div class="item">
+        <div class="item-tag tag-do">Recherche</div>
+        <div class="item-title">Citer des éléments factuels et vérifiables sur AGL</div>
+        <div class="item-example"><strong>Pour AGL :</strong> 51 pays à l'international, membre du Groupe MSC, opérateur ferroviaire du corridor Abidjan-Ouagadougou via SITARAIL</div>
+      </div>
+
+      <div class="section-label">Ton et finition</div>
+      <div class="item">
+        <div class="item-tag tag-do">Relecture</div>
+        <div class="item-title">S'assurer qu'il n'y a aucune faute avant d'envoyer</div>
+        <div class="item-desc">Utiliser Word ou LanguageTool. Une faute laisse une mauvaise impression immédiate</div>
+      </div>
+    </div>
+
+    <div class="col col-dont">
+      <div class="col-header">
+        <div class="icon-circle icon-dont">✕</div>
+        <div>
+          <div class="col-label">Absolument à éviter</div>
+          <div class="col-sublabel">Les erreurs éliminatoires</div>
+        </div>
+      </div>
+
+      <div class="section-label">Le piège principal</div>
+      <div class="item">
+        <div class="item-tag tag-dont">Générique</div>
+        <div class="item-title">Envoyer une lettre copiée-collée pour toutes les offres</div>
+        <div class="item-desc">Un recruteur le voit immédiatement. Chaque lettre doit être personnalisée</div>
+        <div class="item-example"><strong>Signal d'alarme :</strong> "Je souhaite rejoindre votre entreprise sérieuse afin d'acquérir de l'expérience"</div>
+      </div>
+      <div class="item">
+        <div class="item-tag tag-dont">Résumé de CV</div>
+        <div class="item-title">Réécrire son CV en prose</div>
+        <div class="item-desc">La lettre explique pourquoi on postule. Elle ne répète pas ce que le CV montre déjà</div>
+      </div>
+
+      <div class="section-label">Le fond</div>
+      <div class="item">
+        <div class="item-tag tag-dont">Centré sur soi</div>
+        <div class="item-title">Ne parler que de soi sans évoquer l'entreprise</div>
+        <div class="item-desc">Une bonne lettre parle autant de l'entreprise que du candidat</div>
+      </div>
+      <div class="item">
+        <div class="item-tag tag-dont">Inventer</div>
+        <div class="item-title">Citer des chiffres faux sur l'entreprise</div>
+        <div class="item-desc">Un recruteur interne repère immédiatement une info erronée</div>
+        <div class="item-example"><strong>Erreur classique :</strong> "AGL est présent dans plus de 100 pays" — faux, et ça se voit</div>
+      </div>
+
+      <div class="section-label">La forme</div>
+      <div class="item">
+        <div class="item-tag tag-dont">Longueur</div>
+        <div class="item-title">Dépasser 1 page</div>
+        <div class="item-desc">1 page est le maximum absolu. Si on dépasse, couper dans le deuxième paragraphe</div>
+      </div>
+      <div class="item">
+        <div class="item-tag tag-dont">Objet</div>
+        <div class="item-title">Mettre un objet vague dans l'email</div>
+        <div class="item-desc">L'objet de l'email doit être identique à celui de la lettre, clair et précis</div>
+        <div class="item-example"><strong>Correct :</strong> Candidature - Stagiaire Transit - Ouagadougou</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stripe-footer"></div>
+  <div class="footer">
+    <span class="footer-text">Au coeur des transformations du Burkina Faso</span>
+    <span class="footer-tag">#AGLMovingTour</span>
+  </div>
+</div>
+
+</body>
+</html>
